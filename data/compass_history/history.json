@@ -1090,5 +1090,17 @@
     "score_credit": -0.18088475064915288,
     "score_curve": 0.3880000114440918,
     "score_momentum": -0.44553141362230636
+  },
+  {
+    "date": "2026-12-02",
+    "composite": 10.404536902821462,
+    "label_en": "Neutral",
+    "label_zh": "中性",
+    "score_trend": 0.3593050944017187,
+    "score_breadth": 0.43199999999999994,
+    "score_vol": -0.2,
+    "score_credit": -0.013595749438193305,
+    "score_curve": 0.42750000953674316,
+    "score_momentum": -0.36617525593382944
   }
 ]

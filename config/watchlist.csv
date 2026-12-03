@@ -17,4 +17,3 @@ GLD,1.0,SPDR Gold Shares,gold,USD
 INTC,1.0,Intel,equity,USD
 STX,1.0,FF5 signal=BUY t=2.5 IR=2.76 [2026-07-07],equity,USD
 VLO,1.0,FF5 signal=BUY t=2.3 IR=2.59 [2026-11-20],equity,USD
-HD,1.0,FF5 signal=SELL t=-1.6 IR=-1.84 [2026-12-03],equity,USD

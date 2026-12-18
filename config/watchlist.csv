@@ -16,3 +16,4 @@ AGG,1.0,iShares Core U.S. Aggregate Bond ETF,bond,USD
 GLD,1.0,SPDR Gold Shares,gold,USD
 INTC,1.0,Intel,equity,USD
 VLO,1.0,FF5 signal=BUY t=2.3 IR=2.59 [2026-11-20],equity,USD
+MPC,1.0,FF5 signal=BUY t=2.5 IR=2.79 [2026-12-18],equity,USD

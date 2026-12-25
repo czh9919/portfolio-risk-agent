@@ -1294,5 +1294,17 @@
     "score_credit": 0.13405152285038913,
     "score_curve": 0.3464999198913574,
     "score_momentum": -0.15528782970545585
+  },
+  {
+    "date": "2026-12-25",
+    "composite": 30.113836064912146,
+    "label_en": "Mildly Bullish",
+    "label_zh": "偏牛",
+    "score_trend": 0.33031576177945643,
+    "score_breadth": 0.3039999999999998,
+    "score_vol": 0.6,
+    "score_credit": 0.2497368993932425,
+    "score_curve": 0.3489999771118164,
+    "score_momentum": -0.12056882884625164
   }
 ]
